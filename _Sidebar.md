@@ -2,14 +2,14 @@
 
 **[Getting started](https://github.com/jonhue/amphtml/wiki/Getting-started)**
 
-**[Guides](https://github.com/jonhue/amphtml/wiki)**
+**[Guides](https://github.com/jonhue/amphtml/wiki/Guides)**
 
-**[Docs](https://github.com/jonhue/amphtml/wiki)**
+**[Docs](https://github.com/jonhue/amphtml/wiki/Docs)**
 
-**[Command Line](https://github.com/jonhue/amphtml/wiki)**
+**[Command Line](https://github.com/jonhue/amphtml/wiki/Command-Line)**
 
-[Example applications](https://github.com/jonhue/amphtml/wiki)
+[Example applications](https://github.com/jonhue/amphtml/wiki/Example-applications)
 
-[Contributing](https://github.com/jonhue/amphtml/wiki)
+[Contributing](https://github.com/jonhue/amphtml/wiki/Contributing)
 
-[Bug reports](https://github.com/jonhue/amphtml/wiki)
+[Bug reports](https://github.com/jonhue/amphtml/wiki/Bug-reports)
