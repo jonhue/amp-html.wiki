@@ -1,6 +1,6 @@
 **[Home](https://github.com/jonhue/amphtml/wiki)**
 
-**[Getting started](https://github.com/jonhue/amphtml/wiki)**
+**[Getting started](https://github.com/jonhue/amphtml/wiki/Getting-started)**
 
 **[Guides](https://github.com/jonhue/amphtml/wiki)**
 
