@@ -1,0 +1,1 @@
+CLI: amphtml component NAME
