@@ -1,1 +1,0 @@
-CLI: amphtml helper NAME
