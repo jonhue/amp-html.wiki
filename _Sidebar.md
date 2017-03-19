@@ -13,3 +13,5 @@
 [Contributing](https://github.com/jonhue/amphtml/wiki/Contributing)
 
 [Bug reports](https://github.com/jonhue/amphtml/wiki/Bug-reports)
+
+[FAQ](https://github.com/jonhue/amphtml/wiki/FAQ)
