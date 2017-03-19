@@ -1,1 +1,0 @@
-Commands: amphtml validate URL
