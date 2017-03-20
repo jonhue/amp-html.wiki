@@ -22,3 +22,11 @@ _You can add your own guides, if you feel something is missing in this list._
 * [**Animations** in your app with AMP-HTML](https://github.com/jonhue/amphtml/wiki/Guides:-Animations)
 * [Using **analytics** to track performance of AMP-HTML documents](https://github.com/jonhue/amphtml/wiki/Guides:-Analytics)
 * [Embedding **advertisements** in your app](https://github.com/jonhue/amphtml/wiki/Guides:-Ads)
+<br><br>
+## Components
+
+* [Using the **component bundler** to install new features](https://github.com/jonhue/amphtml/wiki/Guides:-Component-Bundler)
+<br><br>
+## Testing
+
+* [How to **test** and **validate** your AMP-HTML document](https://github.com/jonhue/amphtml/wiki/Guides:-Test-and-validate)
