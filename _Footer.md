@@ -1,1 +1,1 @@
-Copyright © 2017 Jonas Hübotter, [http://jonhue.me](http://jonhue.me)
+Copyright © 2017 Jonas Hübotter, https://railsamp.com
