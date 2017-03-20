@@ -13,3 +13,12 @@ _You can add your own guides, if you feel something is missing in this list._
 * [Creating AMP-HTML **Forms**](https://github.com/jonhue/amphtml/wiki/Guides:-Forms)
 * [**Assets:** How to use stylesheets and javascript](https://github.com/jonhue/amphtml/wiki/Guides:-Assets)
 * [**SplitView:** Creating HTML and AMP-HTML versions of your views simultaneously](https://github.com/jonhue/amphtml/wiki/Guides:-SplitView)
+
+### Powerful Features
+
+* [**User authentication** with AMP-HTML](https://github.com/jonhue/amphtml/wiki/Guides:-User-authentication)
+* [Creating a **blog**](https://github.com/jonhue/amphtml/wiki/Guides:-Create-a-blog)
+* [Push **notifications** for your app](https://github.com/jonhue/amphtml/wiki/Guides:-Notifications)
+* [**Animations** in your app with AMP-HTML](https://github.com/jonhue/amphtml/wiki/Guides:-Animations)
+* [Using **analytics** to track performance of AMP-HTML documents](https://github.com/jonhue/amphtml/wiki/Guides:-Analytics)
+* [Embedding **advertisements** in your app](https://github.com/jonhue/amphtml/wiki/Guides:-Ads)
