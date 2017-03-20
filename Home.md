@@ -9,5 +9,5 @@ Here you'll find lots of additional information about AMP-HTML and answers to th
 * [**Command Line**](https://github.com/jonhue/amphtml/wiki/Command-Line) - the AMP-HTML CLI
 * [Example applications](https://github.com/jonhue/amphtml/wiki/Example-applications) - demonstrating various features of AMP-HTML
 * [FAQ](https://github.com/jonhue/amphtml/wiki/FAQ) - answers on the most frequently asked questions
-* [Contributing](https://github.com/jonhue/amphtml/wiki/Contributing) - we hope you'll help extending AMP-HTML
+* [Contributing](https://github.com/jonhue/amphtml/wiki/Contributing) - we hope you'll help improving AMP-HTML
 * [Bug reports](https://github.com/jonhue/amphtml/wiki/Bug-reports) - how to handle problems & bugs you encounter
