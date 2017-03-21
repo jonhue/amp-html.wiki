@@ -48,10 +48,8 @@ Then run ...
 
 Now your app uses AMP. Don't forget to **restart your server**.
 
-Then run ...
+Validate your site using the AMP validator:
 
     $ amphtml validate root -r
-
-... to validate your site using the AMP validator.
 
 Open the Dev-Tools (F12) and notice that the AMP validation was successfull.
