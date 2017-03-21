@@ -37,3 +37,21 @@ and run `bundle` in your terminal.
 Now generate the files necessary for AMP-HTML:
 
     $ rails g amphtml:bundle -n "Hello AMP"
+
+_Overwrite the conflicting files._
+
+Then run ...
+
+    $ amphtml test all
+
+... and fix all problems.
+
+Now your app uses AMP. Don't forget to **restart your server**.
+
+Then run ...
+
+    $ amphtml validate root -r
+
+... to validate your site using the AMP validator.
+
+Open the Dev-Tools (F12) and notice that the AMP validation was successfull.
