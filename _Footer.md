@@ -1,1 +1,1 @@
-Copyright © 2017 Jonas Hübotter, https://railsamp.com
+Copyright © 2017 Slooob, https://developer.slooob.com/open-source
