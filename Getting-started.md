@@ -8,6 +8,7 @@ _If you already have an app, refer to the [**Migrating to AMP HTML**](https://gi
 First things first, we need to create a Rails app with a controller:
 
     $ rails new hello_amp
+    $ cd hello_amp
     $ rails g controller welcome index
 
 Then go into your routes and add:
