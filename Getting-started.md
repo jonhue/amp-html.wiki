@@ -29,20 +29,20 @@ and open `http://localhost:3000`. You should see the index page of your `app/vie
 Add to your Gemfile:
 
 ```ruby
-gem 'amphtml'
+gem 'amp-html'
 ```
 
 and run `bundle` in your terminal.
 
 Now generate the files necessary for AMP-HTML:
 
-    $ rails g amphtml:bundle -n "Hello AMP"
+    $ rails g amp-html:bundle -n "Hello AMP"
 
 _Overwrite the conflicting files._
 
 Then run ...
 
-    $ amphtml test all
+    $ amp-html test all
 
 ... and fix all problems.
 
@@ -50,6 +50,6 @@ Now your app uses AMP. Don't forget to **restart your server**.
 
 Validate your site using the AMP validator:
 
-    $ amphtml validate root -r
+    $ amp-html validate root -r
 
 Open the Dev-Tools (F12) and notice that the AMP validation was successfull.
