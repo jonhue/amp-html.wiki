@@ -1,7 +1,7 @@
-_If you already have an app, refer to the [**Migrating to AMP HTML**](https://github.com/slooob/amphtml/wiki/Guides:-Migrating-to-AMP-HTML) guide._
+_If you already have an app, refer to the [**Migrating to AMP HTML**](https://github.com/slooob/amp-html/wiki/Guides:-Migrating-to-AMP-HTML) guide._
 <br><br>
-* [Creating a new Rails app](https://github.com/slooob/amphtml/wiki/Getting-started#creating-a-new-rails-app)
-* [Installing AMP-HTML](https://github.com/slooob/amphtml/wiki/Getting-started#installing-amp-html)
+* [Creating a new Rails app](#creating-a-new-rails-app)
+* [Installing AMP-HTML](#installing-amp-html)
 <br><br>
 ## Creating a new Rails app
 
