@@ -36,7 +36,7 @@ and run `bundle` in your terminal.
 
 Now generate the files necessary for AMP-HTML:
 
-    $ rails g amp-html:bundle -n "Hello AMP"
+    $ rails g amp_html:bundle -n "Hello AMP"
 
 _Overwrite the conflicting files._
 
