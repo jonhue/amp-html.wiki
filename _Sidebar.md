@@ -1,17 +1,17 @@
-**[Home](https://github.com/slooob/amphtml/wiki)**
+**[Home](https://github.com/slooob/amp-html/wiki)**
 
-**[Getting started](https://github.com/slooob/amphtml/wiki/Getting-started)**
+**[Getting started](https://github.com/slooob/amp-html/wiki/Getting-started)**
 
-**[Guides](https://github.com/slooob/amphtml/wiki/Guides)**
+**[Guides](https://github.com/slooob/amp-html/wiki/Guides)**
 
-**[Docs](https://github.com/slooob/amphtml/wiki/Docs)**
+**[Docs](https://github.com/slooob/amp-html/wiki/Docs)**
 
-**[Command Line](https://github.com/slooob/amphtml/wiki/Command-Line)**
+**[Command Line](https://github.com/slooob/amp-html/wiki/Command-Line)**
 
-[Example applications](https://github.com/slooob/amphtml/wiki/Example-applications)
+[Example applications](https://github.com/slooob/amp-html/wiki/Example-applications)
 
-[FAQ](https://github.com/slooob/amphtml/wiki/FAQ)
+[FAQ](https://github.com/slooob/amp-html/wiki/FAQ)
 
-[Contributing](https://github.com/slooob/amphtml/blob/master/CONTRIBUTING.md)
+[Contributing](https://github.com/slooob/amp-html/blob/master/CONTRIBUTING.md)
 
-[Bug reports](https://github.com/slooob/amphtml/wiki/Bug-reports)
+[Bug reports](https://github.com/slooob/amp-html/wiki/Bug-reports)
