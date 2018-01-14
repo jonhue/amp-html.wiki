@@ -1,17 +1,17 @@
-**[Home](https://github.com/slooob/amp-html/wiki)**
+**[Home](https://github.com/jonhue/amp-html/wiki)**
 
-**[Getting started](https://github.com/slooob/amp-html/wiki/Getting-started)**
+**[Getting started](Getting-started)**
 
-**[Guides](https://github.com/slooob/amp-html/wiki/Guides)**
+**[Guides](Guides)**
 
-**[Docs](https://github.com/slooob/amp-html/wiki/Docs)**
+**[Docs](Docs)**
 
-**[Command Line](https://github.com/slooob/amp-html/wiki/Command-Line)**
+**[Command Line](Command-Line)**
 
-[Example applications](https://github.com/slooob/amp-html/wiki/Example-applications)
+[Example applications](Example-applications)
 
-[FAQ](https://github.com/slooob/amp-html/wiki/FAQ)
+[FAQ](FAQ)
 
-[Contributing](https://github.com/slooob/amp-html/blob/master/CONTRIBUTING.md)
+[Contributing](https://github.com/jonhue/amp-html/blob/master/CONTRIBUTING.md)
 
-[Bug reports](https://github.com/slooob/amp-html/wiki/Bug-reports)
+[Bug reports](Bug-reports)
