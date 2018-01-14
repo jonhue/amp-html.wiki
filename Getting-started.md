@@ -15,7 +15,7 @@ Then go into your routes and add:
 
 ```ruby
 Rails.application.routes.draw do
-  root 'welcome#index'
+    root 'welcome#index'
 end
 ```
 
