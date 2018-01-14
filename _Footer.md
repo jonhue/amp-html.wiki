@@ -1,1 +1,1 @@
-Copyright © 2017 Slooob, https://developer.slooob.com/open-source
+Copyright © 2018 Jonas Hübotter, https://jonhue.me
