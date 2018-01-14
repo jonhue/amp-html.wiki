@@ -1,7 +1,7 @@
 Welcome to the amphtml wiki!
-Here you'll find lots of additional information about AMP-HTML and answers to the most frequently asked questions.
+Here you'll find lots of additional information about AMP and answers to the most frequently asked questions.
 
-* [**Getting started**](https://github.com/slooob/amp-html/wiki/Getting-started) - getting started with your first AMP-HTML app
+* [**Getting started**](Getting-started) - getting started with your first AMP app
 * [**Guides**](https://github.com/slooob/amp-html/wiki/Guides) - How to use AMP-HTML to build awesome web applications
 * [**Docs**](https://github.com/slooob/amp-html/wiki/Docs) - Detailed references on components and helpers
     * [Components](https://github.com/slooob/amp-html/tree/master/lib/amphtml/components/docs) - add superpowers extending AMP-HTML's functionality
