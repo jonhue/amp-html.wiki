@@ -19,7 +19,7 @@ Rails.application.routes.draw do
 end
 ```
 
-Now start your server in a new terminal:
+Now start your server in a new terminal window:
 
     $ rails s
 
