@@ -1,7 +1,7 @@
 _If you already have an app, refer to the [**Migrating to AMP HTML**](https://github.com/slooob/amp-html/wiki/Guides:-Migrating-to-AMP-HTML) guide._
 <br><br>
 * [Creating a new Rails app](#creating-a-new-rails-app)
-* [Installing AMP-HTML](#installing-amp-html)
+* [Installing amp-html](#installing-amp-html)
 <br><br>
 ## Creating a new Rails app
 
@@ -25,7 +25,7 @@ Now start your server in a new terminal window:
 
 and open `http://localhost:3000`. You should see the index page of your `app/views/welcome` directory.
 <br><br>
-## Installing AMP-HTML
+## Installing amp-html
 
 Add to your Gemfile:
 
