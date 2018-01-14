@@ -40,16 +40,15 @@ Now generate the files necessary:
     $ rails g mozaic:install
     $ rails g amp_html
 
-Then run ...
-
-    $ amp-html test all
-
-... and fix all problems.
-
 Now your app uses AMP. Don't forget to **restart your server**.
 
-Validate your site using the AMP validator:
+Let's leverage the power of [Mozaic](https://github.com/jonhue/mozaic) to make the use of AMP in our app fully dynamic. Replace the contents of your `app/views/layouts/application.html.erb` file with:
 
-    $ amp-html validate root -r
+```haml
+= amp_mozaic do
+    = yield
+```
 
-Open the Dev-Tools (F12) and notice that the AMP validation was successfull.
+Lastly before our integration is complete, make sure to remove Turbolinks from your apps asset pipeline (`app/assets/javascripts/application.js`) as it does not work well with AMP.
+
+Now take a look at your app with a browser. Launch `http://localhost:3000#development=1`. Open the Dev-Tools (`F12`) and notice that the AMP validation was successfull.
