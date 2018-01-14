@@ -40,7 +40,7 @@ Now generate the files necessary:
     $ rails g mozaic:install
     $ rails g amp_html
 
-Now your app uses AMP. Don't forget to **restart your server**.
+Your app is now using AMP. Don't forget to **restart your server**.
 
 Let's leverage the power of [Mozaic](https://github.com/jonhue/mozaic) to make the use of AMP in our app fully dynamic. Replace the contents of your `app/views/layouts/application.html.erb` file with:
 
