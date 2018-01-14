@@ -12,7 +12,7 @@ _You can add your own guides, if you feel something is missing in this list._
 * [Embedding **Media** in AMP documents](Guides:-Embedding-Media)
 * [Creating amp-html **Forms**](Guides:-Forms)
 * [**Assets:** How to use stylesheets and javascript](Guides:-Assets)
-* [**SplitView:** Creating HTML and amp-html versions of your views simultaneously](/Guides:-SplitView)
+* [**SplitView:** Creating HTML and amp-html versions of your views simultaneously](wiki/Guides:-SplitView)
 
 ### Powerful Features
 
