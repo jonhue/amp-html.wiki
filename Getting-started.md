@@ -35,10 +35,9 @@ gem 'amp-html'
 
 and run `bundle` in your terminal.
 
-Before proceeding make sure to install [Mozaic](https://github.com/jonhue/mozaic).
-
 Now generate the files necessary:
 
+    $ rails g mozaic:install
     $ rails g amp_html
 
 Then run ...
