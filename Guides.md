@@ -11,8 +11,8 @@ _You can add your own guides, if you feel something is missing in this list._
 
 * [Embedding **Media** in AMP documents](https://github.com/jonhue/amp-html/wiki/Guides:-Embedding-Media)
 * [Creating amp-html **Forms**](https://github.com/jonhue/amp-html/wiki/Guides:-Forms)
-* [**Assets:** How to use stylesheets and javascript](https://github.com/jonhue/amp-html/wiki/Guides:-Assets)
-* [**SplitView:** Creating HTML and amp-html versions of your views simultaneously](https://github.com/jonhue/amp-html/wiki/Guides:-SplitView)
+* [**Assets:** How to use stylesheets and javascripts](https://github.com/jonhue/amp-html/wiki/Guides:-Assets)
+* [**SplitView:** Creating HTML and AMP versions of your views simultaneously](https://github.com/jonhue/amp-html/wiki/Guides:-SplitView)
 
 ### Powerful Features
 
