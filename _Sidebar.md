@@ -6,8 +6,6 @@
 
 **[Docs](Docs)**
 
-**[Command Line](Command-Line)**
-
 [Example applications](Example-applications)
 
 [FAQ](FAQ)
